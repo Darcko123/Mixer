@@ -1,0 +1,12 @@
+slug: paradise
+name: Paradise
+method: shake
+glass: cocktail
+source: iba
+popularity: 35
+flavors: [fruity, sweet, strong]
+ingredients:
+  - {ingredient: ginebra,              amount: 30, unit: ml}
+  - {ingredient: licor-de-albaricoque, amount: 20, unit: ml}
+  - {ingredient: jugo-de-naranja,      amount: 15, unit: ml}
+instructions: Agitar todos los ingredientes con hielo y colar en copa de cóctel fría.

@@ -1,0 +1,35 @@
+header {
+  position: sticky;
+  top: 0;
+  // Por encima de los z-index internos de Material (las etiquetas de botón usan 1),
+  // pero por debajo del contenedor de overlays del CDK (1000).
+  z-index: 10;
+  background: var(--mat-sys-surface);
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+// La cabecera ocupa todo el ancho, pero su contenido se alinea con la columna de `main`
+// (960px más su relleno de 16px a cada lado).
+mat-toolbar,
+nav {
+  max-width: 992px;
+  margin-inline: auto;
+}
+
+mat-toolbar {
+  justify-content: space-between;
+}
+
+.count {
+  margin-inline-start: 8px;
+  padding: 0 8px;
+  border-radius: 999px;
+  font: var(--mat-sys-label-medium);
+  background: var(--mat-sys-secondary-container);
+  color: var(--mat-sys-on-secondary-container);
+}
