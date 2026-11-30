@@ -18,7 +18,7 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     yield
 
 
-app = FastAPI(title="Mixer API", lifespan=lifespan)
+app = FastAPI(title="Mixer API", version="1.0.0", lifespan=lifespan)
 app.include_router(ingredients.router, prefix="/api")
 app.include_router(inventory.router, prefix="/api")
 app.include_router(recipes.router, prefix="/api")

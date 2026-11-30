@@ -1,6 +1,6 @@
 # Mixer
 
-Aplicación web de mixología: registra los ingredientes que tienes y te recomienda qué cócteles preparar y qué comprar. Ver [PLAN.md](PLAN.md).
+Aplicación web de mixología: registra los ingredientes que tienes y te recomienda qué cócteles preparar y qué comprar.
 
 Stack: Angular · FastAPI · PostgreSQL.
 
@@ -52,3 +52,7 @@ npx ng test --watch=false && npm run build
 ```
 
 La CI ejecuta lo mismo en cada push: `.github/workflows/pre-commit.yml` y `.github/workflows/test.yml`.
+
+## Licencia
+
+[MIT](LICENSE)

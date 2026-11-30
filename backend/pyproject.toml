@@ -1,6 +1,6 @@
 [project]
 name = "mixer-api"
-version = "0.1.0"
+version = "1.0.0"
 description = "API de Mixer: inventario de ingredientes y recomendación de cócteles."
 requires-python = ">=3.12"
 dependencies = [
